@@ -8,7 +8,7 @@
         "bot",
         "inline"
     ],
-    "repository": "https://github.com/CodeXBotz/Inline-Filter-Bot",
+    "repository": "https://github.com/zawhtetaung-kzy/Inline-Filter-Bot",
     "logo": "https://telegra.ph/file/14d3013fda21281c54b61.jpg",
     "env": {
         "TG_BOT_TOKEN": {
@@ -17,7 +17,7 @@
         },
         "OWNER_ID": {
             "description": "An integer of consisting of your owner ID",
-            "value": "1250450587"
+            "value": "7726252322"
         },
         "APP_ID":{
             "description": "your app id, take it from my.telegram.org",
